@@ -307,7 +307,7 @@ get_pubmed_results <- function(query) {
         sum_res <- httr::GET(
           url = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi",
           query = list(db="pubmed", id=current_ids, retmode="json"),
-          httr::config(http_version = 1.1),
+          httr::config(http_version = 2),
           httr::timeout(60)
         )
         
